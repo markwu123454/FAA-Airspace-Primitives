@@ -1,5 +1,5 @@
 {
-  "source": "FAA CIFP 28-day cycle 261029",
+  "source": "FAA CIFP 28-day cycle 261126",
   "format": "arc-encoded primitives (geodesic fitting on WGS84)",
   "scope": "All Class B/C/D airspace shells (CIFP UC subsection)",
   "count": 1115,
@@ -8,7 +8,7 @@
     "B": 351,
     "D": 471
   },
-  "generated": "2026-10-29T16:50:15Z",
+  "generated": "2026-11-26T19:34:10Z",
   "airspaces": [
     {
       "id": "ACYVR_C_A",
